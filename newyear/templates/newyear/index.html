@@ -1,0 +1,15 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Is it New Year?</title>
+        <link href="{% static 'newyear/styles.css' %}" rel ="stylesheet">
+    </head>
+    <body>
+        {% if newyear %}
+            <h1>YES, Happy New Year!!</h1>
+        {% else %}
+            <h1>Nope, Go back to work!</h1>
+        {% endif %}
+    </body>
+</html>
